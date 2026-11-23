@@ -1,0 +1,17 @@
+# Nextflow
+work/
+.nextflow/
+.nextflow.log*
+logs/
+output/
+
+# Local containers and Python caches
+.singularity/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local test inputs and generated run outputs
+/testdata/reads/
+/testdata/test_output*/
+/testdata/true/
