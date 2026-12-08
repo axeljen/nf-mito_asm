@@ -37,6 +37,15 @@ Boolean options accept bare flags (for example `--output_gb`) or explicit
 `true`/`false` values (for example `--output_gb false`). Boolean and string
 values in parameter files are both supported; other values are rejected.
 
+## Running on Arrhenius
+
+Select the Arrhenius SLURM profile and supply your account:
+
+```bash
+nextflow run main.nf -profile arrhenius --slurm_account YOUR_SLURM_ACCOUNT \
+    --input sheet.csv --reference_mito ref.gb
+```
+
 ## Reference-guided scaffolding
 
 Enable with:
